@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply m-0 bg-canvas font-sans text-sm text-ink antialiased; }
+  button, input, textarea, select { @apply font-sans; }
+  a { @apply text-inherit no-underline; }
+}
