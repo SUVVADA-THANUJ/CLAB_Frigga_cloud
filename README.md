@@ -181,10 +181,6 @@ In the verification run for this documentation, the backend suite passed: 1 test
 
 The development notes supplied for this project also record manual checks of API responses, stored issue documents, displayed data, status updates, and reproduced/fixed errors. These checks are separate from the automated test results above.
 
-## Screenshots and demonstration
-
-No application screenshots or demonstration video were found in the repository. `frontend/src/assets/hero.png` is an application asset, not a screenshot, and is not presented as one here. To complete this section visually, capture genuine screenshots of the login page, student dashboard, report form, administrator dashboard, and issue details/management page. No demo-video link is currently available.
-
 ## Code0 AI development experience
 
 The developer reports using **Code0 VS Code Extension — Frigga Cloud** during development. The activities below describe the reported Code0 work and the checks the developer carried out independently. They do not attribute any work to GitHub Copilot.
